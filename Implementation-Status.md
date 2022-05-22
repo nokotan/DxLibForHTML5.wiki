@@ -5,7 +5,7 @@
 | ✅ | Implemented & Supported |
 | 🚧 | Implementing |
 | ❔ | Unknown |
-| ❌ | Currently Not Implemented (will be Implemented in Feature Releases) |
+| ❌ | Currently Not Implemented (will be Implemented in Future Releases) |
 | 🚫 | Will Not Implemented |
 
 # Graphics
